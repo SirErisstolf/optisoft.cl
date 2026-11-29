@@ -1,0 +1,21 @@
+# FTP configuration template for deploying Optisoft to cPanel.
+# 1. Copy this file to .ftpconfig  (cp .ftpconfig.example .ftpconfig)
+# 2. Replace the values with your real cPanel credentials.
+# 3. NEVER commit .ftpconfig to git (it is already in .gitignore).
+
+# cPanel FTP host. Can be the domain or the server name shown in
+# cPanel → "FTP Accounts".
+FTP_HOST="your-server.example.com"
+
+# FTP user. In cPanel it usually looks like user@domain.tld
+FTP_USER="user@example.com"
+
+# FTP user password.
+FTP_PASS="YOUR_PASSWORD_HERE"
+
+# Remote destination path. For the main domain in cPanel it is almost
+# always /public_html. For subdomains: /public_html/subdomain.
+FTP_REMOTE_PATH="/public_html"
+
+# (Optional) Final site URL — only printed when the deploy finishes.
+SITE_URL="https://your-domain.example.com"

@@ -1,0 +1,4 @@
+.ftpconfig
+.DS_Store
+*.lftp
+node_modules/
