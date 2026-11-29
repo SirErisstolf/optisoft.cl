@@ -1,421 +1,273 @@
 <!doctype html>
-<html lang="es" data-theme="dark">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Optisoft — Optimización de software, rendimiento y costos en la nube. Hacemos que tus sistemas corran más rápido y cuesten menos."
-    />
-    <title>Optisoft — Software más rápido, más liviano, más barato</title>
-    <link
-      href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900&display=swap"
-      rel="stylesheet"
-    />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-      :root {
-        --bg-primary: #0b0f17;
-        --bg-secondary: #0f1522;
-        --text-primary: #f4f6fb;
-        --text-secondary: #b6c0d2;
-        --text-tertiary: #7c8aa3;
-        --border-color: rgba(255, 255, 255, 0.08);
-        --navbar-bg: rgba(11, 15, 23, 0.75);
-      }
-      html[data-theme='light'] {
-        --bg-primary: #f7f8fb;
-        --bg-secondary: #ffffff;
-        --text-primary: #0b1220;
-        --text-secondary: #384258;
-        --text-tertiary: #6b7590;
-        --border-color: rgba(11, 18, 32, 0.08);
-        --navbar-bg: rgba(255, 255, 255, 0.75);
-      }
-      * { font-family: 'Roboto', system-ui, sans-serif; }
-      body { background: var(--bg-primary); color: var(--text-primary); }
-      .text-adaptive { color: var(--text-primary); }
-      .text-adaptive-secondary { color: var(--text-secondary); }
-      .text-adaptive-tertiary { color: var(--text-tertiary); }
-      .bg-adaptive { background: var(--bg-primary); }
-      .border-adaptive { border-color: var(--border-color); }
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Optisoft · Ordena, muestra y haz crecer tu negocio</title>
+  <meta name="description" content="Acompañamos a pequeños negocios a saber si están ganando plata, a mostrarse en internet y a crecer. Conoce Mi Negocio: caja, gastos y balance mensual por 0,5 UF al mes.">
+  <meta name="theme-color" content="#0b6e63">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://optisoft.cl/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:title" content="Optisoft · ¿Tu negocio está ganando o perdiendo plata?">
+  <meta property="og:description" content="Te ayudamos a tener tus números claros, a mostrar tu negocio y a crecer, con alguien que te acompaña de cerca.">
+  <meta property="og:url" content="https://optisoft.cl/">
+  <meta property="og:image" content="https://optisoft.cl/assets/img/balance.webp">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
 
-      .brand-gradient {
-        background: linear-gradient(90deg, #f59e0b 0%, #ef4444 45%, #d946ef 100%);
-        -webkit-background-clip: text;
-        background-clip: text;
-        color: transparent;
-      }
-      .brand-btn {
-        background: linear-gradient(90deg, #f59e0b, #ef4444);
-      }
-      .brand-btn:hover {
-        background: linear-gradient(90deg, #fbbf24, #f43f5e);
-      }
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/" aria-label="Optisoft, inicio">
+        <img src="/assets/logo.svg" alt="" width="42" height="28">
+        <span>opti<b>soft</b></span>
+      </a>
+      <nav class="nav" aria-label="Secciones">
+        <a href="#servicios">Servicios</a>
+        <a href="#mi-negocio">Mi Negocio</a>
+        <a href="#como-trabajamos">Cómo trabajamos</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+      <a class="btn btn-primary btn-small" href="https://wa.me/56975189609?text=Hola%20Optisoft%2C%20quiero%20saber%20m%C3%A1s" target="_blank" rel="noopener">Conversemos</a>
+    </div>
+  </header>
 
-      @keyframes blob {
-        0%, 100% { transform: translate(0, 0) scale(1); }
-        33% { transform: translate(30px, -50px) scale(1.1); }
-        66% { transform: translate(-20px, 20px) scale(0.9); }
-      }
-      .animate-blob { animation: blob 14s infinite ease-in-out; }
-      .animation-delay-2000 { animation-delay: 2s; }
-      .animation-delay-4000 { animation-delay: 4s; }
-
-      @keyframes floaty {
-        0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.35; }
-        50% { transform: translateY(-30px) rotate(6deg); opacity: 0.7; }
-      }
-      .floating-particle { animation: floaty 18s infinite ease-in-out; }
-
-      @keyframes fadeIn {
-        from { opacity: 0; transform: translateY(12px); }
-        to { opacity: 1; transform: translateY(0); }
-      }
-      .animate-fade-in { animation: fadeIn 0.8s ease-out forwards; }
-
-      .grid-bg {
-        background-image:
-          linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
-          linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
-        background-size: 40px 40px;
-      }
-      html[data-theme='light'] .grid-bg {
-        background-image:
-          linear-gradient(rgba(11,18,32,0.05) 1px, transparent 1px),
-          linear-gradient(90deg, rgba(11,18,32,0.05) 1px, transparent 1px);
-      }
-
-      .glass {
-        background: rgba(255, 255, 255, 0.05);
-        backdrop-filter: blur(20px);
-        border: 1px solid rgba(255, 255, 255, 0.10);
-      }
-      html[data-theme='light'] .glass {
-        background: rgba(255, 255, 255, 0.75);
-        border: 1px solid rgba(11, 18, 32, 0.08);
-      }
-    </style>
-  </head>
-  <body class="min-h-screen">
-    <!-- NAV -->
-    <nav class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" style="background: var(--navbar-bg); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-color);">
-      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-        <a href="#start" class="flex items-center space-x-2 group">
-          <div class="w-9 h-9 rounded-xl brand-btn flex items-center justify-center font-black text-white">O</div>
-          <span class="text-adaptive font-bold text-xl tracking-tight">Optisoft</span>
-        </a>
-        <div class="hidden md:flex items-center space-x-8">
-          <a href="#start" class="text-adaptive-secondary hover:text-amber-400 text-base font-medium transition">Inicio</a>
-          <a href="#services" class="text-adaptive-secondary hover:text-amber-400 text-base font-medium transition">Servicios</a>
-          <a href="#us" class="text-adaptive-secondary hover:text-amber-400 text-base font-medium transition">Nosotros</a>
-          <a href="#products" class="text-adaptive-secondary hover:text-amber-400 text-base font-medium transition">Productos</a>
-          <a href="#contact" class="text-adaptive-secondary hover:text-amber-400 text-base font-medium transition">Contacto</a>
-          <button id="theme-toggle" aria-label="Cambiar tema" class="p-2 rounded-lg hover:bg-white/10 transition">
-            <span id="theme-icon">🌙</span>
-          </button>
+  <main id="contenido">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Para pequeños y medianos negocios</p>
+          <h1>¿Tu negocio está <span class="hl-income">ganando</span> o <span class="hl-expense">perdiendo</span> plata?</h1>
+          <p class="lead">Muchos negocios venden todos los días y aun así no saben si ganan. En Optisoft te ayudamos a tener tus números claros, a mostrar tu negocio y a crecer, con alguien que te acompaña de cerca.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://wa.me/56975189609?text=Hola%20Optisoft%2C%20quiero%20ordenar%20mi%20negocio" target="_blank" rel="noopener">Conversemos por WhatsApp</a>
+            <a class="btn" href="#mi-negocio">Conoce Mi Negocio</a>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="Ejemplo de balance del mes">
+          <div class="hero-card-head">
+            <span>Balance de noviembre</span>
+            <span class="muted small">Pizzería de ejemplo</span>
+          </div>
+          <div class="stat"><span>Lo que vendí</span><strong class="c-income">$511.690</strong></div>
+          <div class="stat"><span>Lo que gasté</span><strong class="c-expense">$85.000</strong></div>
+          <div class="stat stat-total"><span>Lo que gané</span><strong>$426.690</strong></div>
+          <p class="hero-card-foot">Así de claro, todos los meses.</p>
         </div>
       </div>
-    </nav>
+    </section>
 
-    <main>
-      <!-- HERO -->
-      <section id="start" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
-        <div class="absolute inset-0 grid-bg opacity-40"></div>
-        <div class="absolute inset-0 overflow-hidden pointer-events-none">
-          <!-- floating perf glyphs -->
-          <div class="absolute font-mono text-sm md:text-base floating-particle text-amber-400/30" style="left:12%; top:22%; animation-delay:0.5s;">O(n)</div>
-          <div class="absolute font-mono text-sm md:text-base floating-particle text-red-400/30" style="left:82%; top:18%; animation-delay:2.3s;">p99</div>
-          <div class="absolute font-mono text-sm md:text-base floating-particle text-fuchsia-400/30" style="left:24%; top:70%; animation-delay:1.4s;">↑ 12x</div>
-          <div class="absolute font-mono text-sm md:text-base floating-particle text-amber-400/30" style="left:78%; top:62%; animation-delay:3.1s;">42ms</div>
-          <div class="absolute font-mono text-sm md:text-base floating-particle text-red-400/30" style="left:52%; top:12%; animation-delay:0.9s;">Δcost</div>
-          <div class="absolute font-mono text-sm md:text-base floating-particle text-fuchsia-400/30" style="left:8%; top:48%; animation-delay:4.2s;">→ meta</div>
-          <div class="absolute font-mono text-sm md:text-base floating-particle text-amber-400/30" style="left:64%; top:38%; animation-delay:2.7s;">O(log n)</div>
-          <div class="absolute font-mono text-sm md:text-base floating-particle text-red-400/30" style="left:36%; top:85%; animation-delay:3.9s;">-73%</div>
-        </div>
-        <div class="absolute top-0 -left-4 w-96 h-96 bg-amber-500 rounded-full mix-blend-screen filter blur-3xl opacity-20 animate-blob"></div>
-        <div class="absolute top-0 -right-4 w-96 h-96 bg-red-500 rounded-full mix-blend-screen filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
-        <div class="absolute -bottom-8 left-20 w-96 h-96 bg-fuchsia-600 rounded-full mix-blend-screen filter blur-3xl opacity-20 animate-blob animation-delay-4000"></div>
+    <!-- Who -->
+    <section class="band">
+      <div class="wrap">
+        <h2 class="center">¿Es para mi negocio?</h2>
+        <p class="center muted section-lead">Si vendes productos o servicios y quieres ordenarte, sí. Partimos con negocios de comida, pero sirve para cualquier negocio simple.</p>
+        <ul class="chips" role="list">
+          <li>🍕 Comida y cafeterías</li>
+          <li>🧶 Artesanía</li>
+          <li>🛍️ Tiendas y almacenes</li>
+          <li>🔧 Talleres y servicios</li>
+          <li>🏭 Pequeña manufactura</li>
+          <li>🏠 Emprendimientos desde casa</li>
+        </ul>
+      </div>
+    </section>
 
-        <div class="relative z-10 max-w-7xl mx-auto px-6 text-center">
-          <div class="space-y-8 animate-fade-in">
-            <span class="inline-block px-4 py-1.5 text-sm font-semibold rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20">Iniciativa Optisoft</span>
-            <h1 class="text-5xl md:text-7xl lg:text-8xl font-bold text-adaptive leading-tight tracking-tight">
-              Software que corre <span class="brand-gradient">más rápido</span>,<br class="hidden md:block"> cuesta <span class="brand-gradient">menos</span>.
-            </h1>
-            <p class="text-xl md:text-2xl text-adaptive-secondary max-w-3xl mx-auto leading-relaxed">
-              Optimizamos rendimiento, latencia y costos de infraestructura sin reescribir tu sistema.
-              Diagnóstico honesto, mejoras medibles, resultados en semanas — no en trimestres.
-            </p>
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-8">
-              <a href="#contact" class="brand-btn text-white font-semibold rounded-lg px-8 py-4 text-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all">Pedir diagnóstico</a>
-              <a href="#services" class="text-adaptive font-semibold rounded-lg px-8 py-4 text-lg border border-adaptive hover:bg-white/5 transition-all">Ver servicios</a>
-            </div>
-            <div class="grid grid-cols-2 md:grid-cols-3 gap-8 pt-16 max-w-4xl mx-auto">
-              <div class="hover:scale-110 transition-transform duration-300">
-                <div class="text-3xl md:text-4xl font-bold brand-gradient">-40%</div>
-                <div class="text-sm text-adaptive-tertiary mt-2">Costo de nube promedio</div>
-              </div>
-              <div class="hover:scale-110 transition-transform duration-300">
-                <div class="text-3xl md:text-4xl font-bold brand-gradient">3-8×</div>
-                <div class="text-sm text-adaptive-tertiary mt-2">Mejora en latencia p99</div>
-              </div>
-              <div class="hover:scale-110 transition-transform duration-300">
-                <div class="text-3xl md:text-4xl font-bold brand-gradient">6 sem</div>
-                <div class="text-sm text-adaptive-tertiary mt-2">Primer resultado</div>
-              </div>
-            </div>
-          </div>
+    <!-- Key idea -->
+    <section>
+      <div class="wrap two-col">
+        <div>
+          <p class="eyebrow">Lo primero</p>
+          <h2>Ordenarse es saber cuánto ganas</h2>
+          <p>No basta con vender. Para tomar buenas decisiones necesitas responder tres preguntas, todos los meses:</p>
+          <ol class="questions">
+            <li><b>¿Cuánto vendí?</b> Lo que entró a la caja.</li>
+            <li><b>¿Cuánto gasté?</b> Insumos, arriendo, sueldos, cuentas.</li>
+            <li><b>¿Cuánto gané de verdad?</b> La diferencia, sin adivinar.</li>
+          </ol>
+          <p>Con esas respuestas puedes subir un precio a tiempo, dejar de vender lo que no deja nada o saber si te alcanza para contratar a alguien.</p>
         </div>
-      </section>
+        <figure class="shot">
+          <img src="/assets/img/balance.webp" alt="Pantalla Mi balance de Mi Negocio: ingresos, egresos y ganancia del mes, y lo que más se vende" width="1280" height="800" loading="lazy">
+          <figcaption>Mi balance: ingresos, egresos y ganancia del mes, y qué producto te deja más.</figcaption>
+        </figure>
+      </div>
+    </section>
 
-      <!-- SERVICES -->
-      <section id="services" class="py-24 relative overflow-hidden" style="background: var(--bg-secondary); scroll-margin-top: 80px;">
-        <div class="relative z-10 max-w-7xl mx-auto px-6">
-          <div class="text-center mb-16">
-            <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold text-adaptive mb-6 tracking-tight">Nuestros <span class="brand-gradient">Servicios</span></h2>
-            <p class="text-xl text-adaptive-secondary max-w-2xl mx-auto">Cuatro frentes de optimización. Cero humo. Todo con números antes y después.</p>
-          </div>
-          <div class="grid md:grid-cols-2 gap-8">
-            <div class="glass rounded-2xl p-8 hover:scale-[1.02] hover:border-amber-500/40 transition-all duration-300 group">
-              <div class="w-14 h-14 rounded-xl brand-btn flex items-center justify-center text-2xl mb-5">⚡</div>
-              <h3 class="text-2xl font-bold text-amber-400 mb-3">Auditoría de rendimiento</h3>
-              <p class="text-adaptive-secondary text-sm leading-relaxed">Medición de extremo a extremo de tu servidor, base de datos e interfaz. Entregamos los 10 principales cuellos de botella con impacto estimado en latencia y costos.</p>
-            </div>
-            <div class="glass rounded-2xl p-8 hover:scale-[1.02] hover:border-amber-500/40 transition-all duration-300 group">
-              <div class="w-14 h-14 rounded-xl brand-btn flex items-center justify-center text-2xl mb-5">☁️</div>
-              <h3 class="text-2xl font-bold text-amber-400 mb-3">Optimización de nube</h3>
-              <p class="text-adaptive-secondary text-sm leading-relaxed">AWS, GCP y Azure. Dimensionamiento óptimo, instancias reservadas, salida de datos, niveles de almacenamiento. Recuperamos gasto sin tocar la disponibilidad.</p>
-            </div>
-            <div class="glass rounded-2xl p-8 hover:scale-[1.02] hover:border-amber-500/40 transition-all duration-300 group">
-              <div class="w-14 h-14 rounded-xl brand-btn flex items-center justify-center text-2xl mb-5">🧬</div>
-              <h3 class="text-2xl font-bold text-amber-400 mb-3">Refactorización táctica</h3>
-              <p class="text-adaptive-secondary text-sm leading-relaxed">Cirugía sobre rutas críticas, consultas N+1, índices, cacheo y colas. Cambios pequeños con impacto grande, siempre con pruebas.</p>
-            </div>
-            <div class="glass rounded-2xl p-8 hover:scale-[1.02] hover:border-amber-500/40 transition-all duration-300 group">
-              <div class="w-14 h-14 rounded-xl brand-btn flex items-center justify-center text-2xl mb-5">📉</div>
-              <h3 class="text-2xl font-bold text-amber-400 mb-3">Observabilidad</h3>
-              <p class="text-adaptive-secondary text-sm leading-relaxed">Métricas, trazas y objetivos de servicio útiles — no tableros de adorno. Instrumentamos lo justo para que tu equipo detecte regresiones antes que los usuarios.</p>
-            </div>
-          </div>
+    <!-- Services -->
+    <section id="servicios" class="band">
+      <div class="wrap">
+        <p class="eyebrow center">Cómo te acompañamos</p>
+        <h2 class="center">Ordena · Muestra · Crece</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon">📊</div>
+            <h3>Ordena</h3>
+            <p class="muted">Tus números claros y tu negocio en regla.</p>
+            <ul>
+              <li><b>Mi Negocio</b>: caja, gastos y balance del mes</li>
+              <li>Revisión mensual de tus números, juntos</li>
+              <li>Precios: cuánto cobrar para ganar</li>
+              <li>Orientación para formalizarte (SII, boleta, permisos)</li>
+              <li>Medios de pago: tarjetas y links de pago</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="card-icon">👀</div>
+            <h3>Muestra</h3>
+            <p class="muted">Que te encuentren y te elijan.</p>
+            <ul>
+              <li>Tu negocio en Google Maps, con horarios y reseñas</li>
+              <li>Página web con tu catálogo o carta, siempre al día</li>
+              <li>WhatsApp Business: catálogo y respuestas rápidas</li>
+              <li>Instagram y Facebook bien armados</li>
+              <li>Logo, colores y plantillas para tus publicaciones</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="card-icon">📈</div>
+            <h3>Crece</h3>
+            <p class="muted">Más clientes, más ventas.</p>
+            <ul>
+              <li>Contenido para redes: tú mandas fotos, nosotros lo armamos</li>
+              <li>Apps de delivery: PedidosYa, Uber Eats, Rappi</li>
+              <li>Más reseñas y clientes que vuelven</li>
+              <li>Publicidad local con presupuestos pequeños</li>
+              <li>Talleres para dueños de negocios</li>
+            </ul>
+          </article>
         </div>
-      </section>
+        <p class="center cta-under">
+          <a class="btn btn-primary" href="https://wa.me/56975189609?text=Hola%20Optisoft%2C%20quiero%20cotizar%20un%20plan" target="_blank" rel="noopener">Cotiza tu plan por WhatsApp</a>
+        </p>
+        <p class="center muted small">Armamos el plan según lo que tu negocio necesita. Escríbenos y te contamos.</p>
+      </div>
+    </section>
 
-      <!-- VALUES -->
-      <section id="us" class="py-24 relative overflow-hidden" style="scroll-margin-top: 80px;">
-        <div class="absolute top-20 right-1/4 w-80 h-80 bg-amber-500 rounded-full mix-blend-screen filter blur-3xl opacity-10"></div>
-        <div class="absolute bottom-20 left-1/4 w-96 h-96 bg-fuchsia-600 rounded-full mix-blend-screen filter blur-3xl opacity-10"></div>
-        <div class="max-w-7xl mx-auto px-6 relative z-10">
-          <div class="text-center mb-16">
-            <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold text-adaptive mb-4 tracking-tight"><span class="brand-gradient">Nosotros</span></h2>
-            <h3 class="text-2xl md:text-3xl font-semibold text-amber-400">Cómo trabajamos</h3>
-          </div>
-          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <div class="glass rounded-2xl p-6 flex gap-4 hover:border-amber-500/40 transition-all">
-              <div class="flex-shrink-0 w-12 h-12 rounded-lg brand-btn flex items-center justify-center text-xl">🔬</div>
-              <div>
-                <h4 class="text-lg font-bold text-amber-400 mb-1">Diagnóstico con datos</h4>
-                <p class="text-sm text-adaptive-secondary leading-relaxed">Nada de intuición. Antes de proponer, medimos: gráficos de llamas, trazas, consultas lentas y costos por servicio.</p>
-              </div>
-            </div>
-            <div class="glass rounded-2xl p-6 flex gap-4 hover:border-amber-500/40 transition-all">
-              <div class="flex-shrink-0 w-12 h-12 rounded-lg brand-btn flex items-center justify-center text-xl">🎯</div>
-              <div>
-                <h4 class="text-lg font-bold text-amber-400 mb-1">Impacto medible</h4>
-                <p class="text-sm text-adaptive-secondary leading-relaxed">Cada intervención se reporta con ANTES / DESPUÉS en latencia, throughput y USD. Si no bajó, no cobramos.</p>
-              </div>
-            </div>
-            <div class="glass rounded-2xl p-6 flex gap-4 hover:border-amber-500/40 transition-all">
-              <div class="flex-shrink-0 w-12 h-12 rounded-lg brand-btn flex items-center justify-center text-xl">🤝</div>
-              <div>
-                <h4 class="text-lg font-bold text-amber-400 mb-1">Con tu equipo, no contra él</h4>
-                <p class="text-sm text-adaptive-secondary leading-relaxed">Programación en pareja, revisiones de código y transferencia de conocimiento. Cuando nos vamos, tu equipo queda más fuerte.</p>
-              </div>
-            </div>
-            <div class="glass rounded-2xl p-6 flex gap-4 hover:border-amber-500/40 transition-all">
-              <div class="flex-shrink-0 w-12 h-12 rounded-lg brand-btn flex items-center justify-center text-xl">🔒</div>
-              <div>
-                <h4 class="text-lg font-bold text-amber-400 mb-1">Sin dependencias forzadas</h4>
-                <p class="text-sm text-adaptive-secondary leading-relaxed">Usamos tus tecnologías, tu repositorio y tu nube. Nada de plataformas propietarias que después te encadenan.</p>
-              </div>
-            </div>
-            <div class="glass rounded-2xl p-6 flex gap-4 hover:border-amber-500/40 transition-all">
-              <div class="flex-shrink-0 w-12 h-12 rounded-lg brand-btn flex items-center justify-center text-xl">⏱️</div>
-              <div>
-                <h4 class="text-lg font-bold text-amber-400 mb-1">Ciclos cortos</h4>
-                <p class="text-sm text-adaptive-secondary leading-relaxed">Iteraciones de 2 semanas, muestras cada viernes. Sabes qué se hizo, qué viene y cuánto se ahorró.</p>
-              </div>
-            </div>
-            <div class="glass rounded-2xl p-6 flex gap-4 hover:border-amber-500/40 transition-all">
-              <div class="flex-shrink-0 w-12 h-12 rounded-lg brand-btn flex items-center justify-center text-xl">🧭</div>
-              <div>
-                <h4 class="text-lg font-bold text-amber-400 mb-1">Honestidad radical</h4>
-                <p class="text-sm text-adaptive-secondary leading-relaxed">Si tu problema no es de performance sino de arquitectura o de producto, te lo decimos. No inventamos trabajo.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+    <!-- Product -->
+    <section id="mi-negocio">
+      <div class="wrap">
+        <p class="eyebrow center">Nuestro producto</p>
+        <h2 class="center">Mi Negocio</h2>
+        <p class="center muted section-lead">Una aplicación simple, en español y hecha para el día a día de un negocio pequeño. Funciona en el computador, la tablet o el celular, sin instalar nada.</p>
 
-      <!-- PRODUCT -->
-      <section id="products" class="py-24 relative overflow-hidden" style="background: var(--bg-secondary); scroll-margin-top: 80px;">
-        <div class="absolute inset-0 pointer-events-none overflow-hidden">
-          <div class="absolute top-10 left-1/4 w-96 h-96 bg-amber-500 rounded-full mix-blend-screen filter blur-3xl opacity-10"></div>
-          <div class="absolute bottom-10 right-1/4 w-80 h-80 bg-red-500 rounded-full mix-blend-screen filter blur-3xl opacity-10"></div>
+        <div class="features">
+          <div class="feature"><h3>🧾 Caja</h3><p>Vende tocando tus productos. Tus empleados pueden usarla sin ver tus números.</p></div>
+          <div class="feature"><h3>💸 Gastos</h3><p>Anota lo que gastas por categoría: insumos, sueldos, arriendo, cuentas.</p></div>
+          <div class="feature"><h3>📊 Balance del mes</h3><p>Cuánto vendiste, cuánto gastaste y cuánto ganaste. Y qué producto te deja más.</p></div>
+          <div class="feature"><h3>📱 Catálogo con QR</h3><p>Tu carta o lista de precios en línea, con botón de WhatsApp. Imprime el QR y listo.</p></div>
+          <div class="feature"><h3>🔒 PIN de dueño</h3><p>La administración queda protegida con tu PIN. La caja sigue funcionando.</p></div>
+          <div class="feature"><h3>🛟 Ayuda en cada pantalla</h3><p>Explicaciones simples y ejemplos. No necesitas saber de computación.</p></div>
         </div>
-        <div class="relative z-10 max-w-7xl mx-auto px-6">
-          <div class="text-center mb-16">
-            <span class="inline-block px-4 py-1.5 mb-4 text-sm font-semibold rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20">División Optisoft Visor</span>
-            <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold text-adaptive mb-6 tracking-tight">Nuestro <span class="brand-gradient">Producto</span></h2>
-            <p class="text-xl text-adaptive-secondary max-w-2xl mx-auto">Un agente que mira tu infraestructura y te dice — en lenguaje humano — dónde estás gastando de más.</p>
-          </div>
-          <div class="glass rounded-3xl overflow-hidden shadow-2xl">
-            <div class="px-8 py-10 bg-gradient-to-r from-amber-500/15 to-fuchsia-600/15 border-b border-white/10">
-              <div class="flex flex-col md:flex-row md:items-center gap-4">
-                <div class="flex-shrink-0 w-16 h-16 rounded-2xl brand-btn flex items-center justify-center text-3xl shadow-lg">🔎</div>
-                <div>
-                  <h3 class="text-3xl md:text-4xl font-bold text-adaptive">Optisoft Visor</h3>
-                  <p class="text-amber-400 font-medium mt-1 text-lg">Auditoría continua de costos y rendimiento con IA</p>
-                </div>
-              </div>
-            </div>
-            <div class="p-8">
-              <p class="text-adaptive-secondary text-lg leading-relaxed mb-10 max-w-4xl">
-                Conectas tu cuenta de AWS/GCP, tu Datadog o Grafana, y opcionalmente tu repositorio.
-                <strong class="text-adaptive">Optisoft Visor</strong> analiza patrones de uso, correlaciona costo con rendimiento y produce
-                un informe semanal accionable: qué recurso está sobredimensionado, qué punto de acceso degradó su latencia p99 y qué migración
-                es rentable esta semana.
-              </p>
-              <div>
-                <h4 class="text-xl font-bold text-adaptive mb-6">¿Qué te da?</h4>
-                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-                  <div class="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-amber-500/40 transition-all">
-                    <span class="text-2xl block mb-3">💰</span>
-                    <h5 class="font-semibold text-adaptive mb-2">Ahorro semanal</h5>
-                    <p class="text-sm text-adaptive-secondary leading-relaxed">Recomendaciones priorizadas por USD/mes recuperables, con el comando exacto para aplicarlas.</p>
-                  </div>
-                  <div class="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-amber-500/40 transition-all">
-                    <span class="text-2xl block mb-3">📊</span>
-                    <h5 class="font-semibold text-adaptive mb-2">Rendimiento en tiempo real</h5>
-                    <p class="text-sm text-adaptive-secondary leading-relaxed">Latencia P50/P95/P99 por punto de acceso, con alertas cuando una regresión aparece en producción.</p>
-                  </div>
-                  <div class="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-amber-500/40 transition-all">
-                    <span class="text-2xl block mb-3">🧠</span>
-                    <h5 class="font-semibold text-adaptive mb-2">Diagnóstico con IA</h5>
-                    <p class="text-sm text-adaptive-secondary leading-relaxed">El agente explica la causa raíz probable y sugiere la solución — sin que tengas que preguntar, ya viene con contexto.</p>
-                  </div>
-                  <div class="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-amber-500/40 transition-all">
-                    <span class="text-2xl block mb-3">🔗</span>
-                    <h5 class="font-semibold text-adaptive mb-2">Integraciones nativas</h5>
-                    <p class="text-sm text-adaptive-secondary leading-relaxed">AWS, GCP, Azure, Datadog, Grafana, GitHub, Slack. Se instala en minutos, no en semanas.</p>
-                  </div>
-                  <div class="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-amber-500/40 transition-all">
-                    <span class="text-2xl block mb-3">🛡️</span>
-                    <h5 class="font-semibold text-adaptive mb-2">Sin acceso de escritura</h5>
-                    <p class="text-sm text-adaptive-secondary leading-relaxed">Solo lectura por defecto. Recomienda, no ejecuta. Tú decides qué aplicar.</p>
-                  </div>
-                  <div class="p-5 rounded-2xl bg-white/5 border border-white/10 hover:border-amber-500/40 transition-all">
-                    <span class="text-2xl block mb-3">📬</span>
-                    <h5 class="font-semibold text-adaptive mb-2">Reporte ejecutivo</h5>
-                    <p class="text-sm text-adaptive-secondary leading-relaxed">Un correo semanal para la dirección técnica y financiera: qué se optimizó, cuánto se ahorró y qué viene.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
-      <!-- CONTACT -->
-      <section id="contact" class="relative py-24 overflow-hidden" style="scroll-margin-top: 80px;">
-        <div class="absolute inset-0 grid-bg opacity-30"></div>
-        <div class="absolute top-1/4 -left-20 w-96 h-96 bg-amber-500 rounded-full mix-blend-screen filter blur-3xl opacity-15 animate-blob"></div>
-        <div class="absolute top-1/2 -right-20 w-96 h-96 bg-fuchsia-600 rounded-full mix-blend-screen filter blur-3xl opacity-15 animate-blob animation-delay-2000"></div>
-        <div class="relative z-10 max-w-7xl mx-auto px-6">
-          <div class="grid lg:grid-cols-2 gap-16 items-start">
-            <div class="space-y-8">
-              <h2 class="text-5xl md:text-6xl lg:text-7xl font-bold text-adaptive leading-tight tracking-tight">
-                Diagnóstico
-                <span class="block brand-gradient">gratis. En serio.</span>
-              </h2>
-              <p class="text-xl text-adaptive-secondary leading-relaxed">
-                Cuéntanos qué te duele — latencia, factura de nube, un servicio que se cae los martes.
-                Te respondemos en menos de 24 horas con una hipótesis y un plan de 2 semanas.
-              </p>
-              <div class="space-y-4">
-                <div class="flex items-center gap-3">
-                  <div class="w-8 h-8 rounded-lg bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400">✓</div>
-                  <span class="text-adaptive-secondary">Respuesta en menos de 24 horas</span>
-                </div>
-                <div class="flex items-center gap-3">
-                  <div class="w-8 h-8 rounded-lg bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400">✓</div>
-                  <span class="text-adaptive-secondary">Diagnóstico inicial sin costo</span>
-                </div>
-                <div class="flex items-center gap-3">
-                  <div class="w-8 h-8 rounded-lg bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400">✓</div>
-                  <span class="text-adaptive-secondary">Acuerdo de confidencialidad firmado antes de mirar tu código</span>
-                </div>
-              </div>
-            </div>
-            <div class="relative">
-              <div class="glass rounded-3xl p-8 md:p-10 shadow-2xl">
-                <div class="space-y-6">
-                  <div class="text-center space-y-2">
-                    <h3 class="text-3xl font-bold text-amber-400">¡Conversemos!</h3>
-                    <p class="text-adaptive-secondary">Completa el formulario y te contactamos pronto.</p>
-                  </div>
-                  <form class="space-y-6" onsubmit="event.preventDefault(); alert('Formulario listo para conectar con el servidor.');">
-                    <div class="space-y-2">
-                      <label for="name" class="block text-sm font-medium text-adaptive-secondary">Nombre <span class="text-red-400">*</span></label>
-                      <input id="name" name="name" type="text" placeholder="Tu nombre" required class="w-full px-4 py-3 rounded-lg bg-white/5 text-adaptive border border-adaptive focus:outline-none focus:ring-2 focus:ring-amber-500 transition-all" />
-                    </div>
-                    <div class="space-y-2">
-                      <label for="email" class="block text-sm font-medium text-adaptive-secondary">Correo electrónico <span class="text-red-400">*</span></label>
-                      <input id="email" name="email" type="email" placeholder="correo@ejemplo.com" required class="w-full px-4 py-3 rounded-lg bg-white/5 text-adaptive border border-adaptive focus:outline-none focus:ring-2 focus:ring-amber-500 transition-all" />
-                    </div>
-                    <div class="space-y-2">
-                      <label for="stack" class="block text-sm font-medium text-adaptive-secondary">Tecnologías principales</label>
-                      <input id="stack" name="stack" type="text" placeholder="Ej: Python + Postgres + AWS" class="w-full px-4 py-3 rounded-lg bg-white/5 text-adaptive border border-adaptive focus:outline-none focus:ring-2 focus:ring-amber-500 transition-all" />
-                    </div>
-                    <div class="space-y-2">
-                      <label for="message" class="block text-sm font-medium text-adaptive-secondary">¿Qué te duele? <span class="text-red-400">*</span></label>
-                      <textarea id="message" name="message" placeholder="Contanos brevemente el problema…" required rows="5" class="w-full px-4 py-3 rounded-lg bg-white/5 text-adaptive border border-adaptive focus:outline-none focus:ring-2 focus:ring-amber-500 transition-all resize-none"></textarea>
-                    </div>
-                    <button type="submit" class="brand-btn w-full text-white font-semibold rounded-lg px-8 py-4 text-lg shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all">Enviar mensaje</button>
-                  </form>
-                </div>
-              </div>
-            </div>
-          </div>
+        <div class="gallery">
+          <figure class="shot">
+            <img src="/assets/img/caja.webp" alt="Pantalla de la Caja: productos por grupo y la venta actual a la derecha" width="1280" height="800" loading="lazy">
+            <figcaption>La Caja: vender es tocar y cobrar.</figcaption>
+          </figure>
+          <figure class="shot shot-phone">
+            <img src="/assets/img/catalogo.webp" alt="Catálogo público en el celular, con productos, precios y botón de WhatsApp" width="390" height="780" loading="lazy">
+            <figcaption>Tu catálogo en el celular de tus clientes.</figcaption>
+          </figure>
         </div>
-      </section>
-    </main>
 
-    <footer class="relative border-t" style="background: var(--navbar-bg); border-color: var(--border-color);">
-      <div class="max-w-7xl mx-auto px-6 py-8 flex flex-col md:flex-row items-center justify-center gap-4">
-        <p class="text-adaptive-tertiary text-sm">© 2026</p>
-        <div class="flex items-center gap-2">
-          <div class="w-7 h-7 rounded-lg brand-btn flex items-center justify-center font-black text-white text-sm">O</div>
-          <span class="text-adaptive font-semibold text-lg">Optisoft</span>
+        <div class="price-card">
+          <span class="badge">Precio de lanzamiento · 50% dcto.</span>
+          <p class="price"><s>1 UF</s> <strong>0,5 UF</strong> <span>al mes</span></p>
+          <p class="price-note">IVA incluido · Sin contrato: cancelas cuando quieras</p>
+          <ul class="checks">
+            <li>Caja, gastos y balance mensual</li>
+            <li>Catálogo público con QR y WhatsApp</li>
+            <li>Te lo dejamos funcionando en una reunión</li>
+          </ul>
+          <a class="btn btn-primary btn-block" href="https://wa.me/56975189609?text=Hola%20Optisoft%2C%20quiero%20Mi%20Negocio" target="_blank" rel="noopener">Quiero Mi Negocio</a>
         </div>
       </div>
-      <div class="absolute bottom-0 left-0 right-0 h-1" style="background: linear-gradient(90deg, #f59e0b, #ef4444, #d946ef);"></div>
-    </footer>
+    </section>
 
-    <script>
-      const btn = document.getElementById('theme-toggle');
-      const icon = document.getElementById('theme-icon');
-      const saved = localStorage.getItem('optisoft-theme');
-      if (saved) {
-        document.documentElement.setAttribute('data-theme', saved);
-        icon.textContent = saved === 'dark' ? '🌙' : '☀️';
-      }
-      btn.addEventListener('click', () => {
-        const cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-        document.documentElement.setAttribute('data-theme', cur);
-        localStorage.setItem('optisoft-theme', cur);
-        icon.textContent = cur === 'dark' ? '🌙' : '☀️';
-      });
-    </script>
-  </body>
+    <!-- Confidentiality -->
+    <section class="band">
+      <div class="wrap privacy">
+        <div class="privacy-icon" aria-hidden="true">🔐</div>
+        <div>
+          <h2>Tus datos son tuyos</h2>
+          <p>Tus ventas, gastos y ganancias son confidenciales. <b>No miramos tus datos a menos que tú nos pidas ayuda</b> con ellos, y cada negocio está completamente separado de los demás. Nunca los compartimos ni los vendemos.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How we work -->
+    <section id="como-trabajamos">
+      <div class="wrap">
+        <h2 class="center">Cómo trabajamos</h2>
+        <ol class="steps">
+          <li><span class="step-n">1</span><h3>Conversamos</h3><p>Nos juntamos, conocemos tu negocio y vemos qué necesitas primero.</p></li>
+          <li><span class="step-n">2</span><h3>Te dejamos todo listo</h3><p>Cargamos tus productos, configuramos tus herramientas y te enseñamos a usarlas.</p></li>
+          <li><span class="step-n">3</span><h3>Te acompañamos</h3><p>Seguimos contigo mes a mes, para que tu negocio esté ordenado y crezca.</p></li>
+        </ol>
+
+        <div class="why">
+          <div><h3>Decisiones con números reales</h3><p>Nuestros consejos parten de lo que de verdad vende y gasta tu negocio, no de recetas genéricas.</p></div>
+          <div><h3>Cerca y en simple</h3><p>Una persona de contacto que te habla claro, sin palabras técnicas.</p></div>
+          <div><h3>Paso a paso</h3><p>Empiezas con lo que más necesitas y sumas servicios cuando tenga sentido.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="preguntas" class="band">
+      <div class="wrap narrow">
+        <h2 class="center">Preguntas frecuentes</h2>
+        <details>
+          <summary>¿Necesito saber de computación?</summary>
+          <p>No. Mi Negocio está pensado para personas sin experiencia: cada pantalla explica qué hacer y te acompañamos al comienzo.</p>
+        </details>
+        <details>
+          <summary>¿Funciona en el celular?</summary>
+          <p>Sí. Funciona en el celular, la tablet y el computador, desde el navegador. No hay que instalar nada.</p>
+        </details>
+        <details>
+          <summary>¿Quién puede ver mis datos?</summary>
+          <p>Solo tú. Tus datos son confidenciales y cada negocio está separado de los demás. Nosotros no los miramos, salvo que tú nos pidas ayuda con ellos.</p>
+        </details>
+        <details>
+          <summary>¿Hay contrato o permanencia mínima?</summary>
+          <p>No. Mi Negocio se paga mes a mes y puedes dejar de usarlo cuando quieras.</p>
+        </details>
+        <details>
+          <summary>¿Mis empleados pueden usar la caja?</summary>
+          <p>Sí. La caja funciona sin tu PIN, pero tus números, precios y gastos quedan protegidos.</p>
+        </details>
+        <details>
+          <summary>¿Cuánto cuestan los otros servicios?</summary>
+          <p>Depende de lo que necesite tu negocio. Escríbenos por WhatsApp y armamos un plan a tu medida.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contacto" class="contact">
+      <div class="wrap center">
+        <h2>Conversemos sobre tu negocio</h2>
+        <p class="section-lead">Cuéntanos qué vendes y qué te gustaría ordenar. Te respondemos personalmente.</p>
+        <div class="cta-row cta-center">
+          <a class="btn btn-light" href="https://wa.me/56975189609?text=Hola%20Optisoft%2C%20quiero%20saber%20m%C3%A1s" target="_blank" rel="noopener">WhatsApp +56 9 7518 9609</a>
+          <a class="btn btn-outline-light" href="mailto:info@optisoft.cl">info@optisoft.cl</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span class="brand brand-small"><img src="/assets/logo.svg" alt="" width="30" height="20"><span>opti<b>soft</b></span></span>
+      <span class="muted small">© 2026 Optisoft · Chile</span>
+      <a class="small" href="https://mi-negocio.optisoft.cl/ingresar">Ingresar a Mi Negocio</a>
+    </div>
+  </footer>
+</body>
 </html>
