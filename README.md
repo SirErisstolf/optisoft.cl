@@ -32,3 +32,7 @@ python3 -m http.server 8090 --bind 127.0.0.1    # http://127.0.0.1:8090
 - Mi Negocio: launch price 0,5 UF/month (50% off 1 UF), VAT included, no contract.
 - Other services: quoted on request.
 - Privacy promise: we don't look at a business's data unless they ask us for help.
+
+## Share image
+`assets/img/share.png` (1200×630) is the link preview for WhatsApp, Facebook, LinkedIn… It is rendered
+from `tools/share.html` (open it in Chrome at 1200×630 and take a screenshot). `tools/` is not deployed.

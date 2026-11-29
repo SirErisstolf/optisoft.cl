@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1200px; height: 630px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background: #f6f5f2; color: #1d1d1b; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px;
+    align-items: center; padding: 0 72px; position: relative; overflow: hidden; }
+  body::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 14px; background: #0b6e63; }
+  .brand { display: flex; align-items: center; gap: 14px; font-size: 40px; letter-spacing: -0.02em; margin-bottom: 34px; }
+  .brand b { color: #0b6e63; font-weight: 800; }
+  h1 { font-size: 60px; line-height: 1.08; letter-spacing: -0.02em; }
+  .g { color: #12733a; } .r { color: #b3261e; }
+  p { margin-top: 22px; font-size: 27px; color: #5d5b55; line-height: 1.35; }
+  .card { background: #fff; border: 1px solid #dedbd3; border-radius: 22px; padding: 30px;
+    box-shadow: 0 2px 4px rgba(0,0,0,.05), 0 12px 32px rgba(0,0,0,.08); }
+  .head { font-weight: 700; font-size: 24px; margin-bottom: 12px; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; padding: 16px 0; border-top: 1px solid #dedbd3; font-size: 22px; }
+  .row strong { font-size: 32px; font-variant-numeric: tabular-nums; }
+  .total { background: #e5f4ea; border-radius: 14px; border-top: 0; padding: 18px 14px; margin: 6px -14px 0; font-weight: 700; }
+  .total strong { color: #12733a; font-size: 38px; }
+</style></head>
+<body>
+  <div>
+    <div class="brand">
+      <svg width="66" height="44" viewBox="0 0 48 32"><path d="M3 16C10.5 5.5 37.5 5.5 45 16C37.5 26.5 10.5 26.5 3 16Z" fill="none" stroke="#0b6e63" stroke-width="3" stroke-linejoin="round"/><circle cx="24" cy="16" r="8.5" fill="#0b6e63"/><rect x="19.2" y="16.5" width="2.6" height="4.5" rx="1" fill="#fff"/><rect x="22.7" y="13.5" width="2.6" height="7.5" rx="1" fill="#fff"/><rect x="26.2" y="10.5" width="2.6" height="10.5" rx="1" fill="#fff"/></svg>
+      <span>opti<b>soft</b></span>
+    </div>
+    <h1>¿Tu negocio está <span class="g">ganando</span> o <span class="r">perdiendo</span> plata?</h1>
+    <p>Te ayudamos a ordenar tus números, mostrar tu negocio y crecer.</p>
+  </div>
+  <div class="card">
+    <div class="head">Balance del mes</div>
+    <div class="row"><span>Lo que vendí</span><strong style="color:#12733a">$511.690</strong></div>
+    <div class="row"><span>Lo que gasté</span><strong style="color:#b3261e">$85.000</strong></div>
+    <div class="row total"><span>Lo que gané</span><strong>$426.690</strong></div>
+  </div>
+</body></html>
