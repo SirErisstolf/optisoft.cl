@@ -1,6 +1,6 @@
-# optisoft.cl
+# Colchagua Emprende (optisoft.cl)
 
-Landing page for Optisoft: we help small and medium businesses get organized (know whether they
+Landing page for Colchagua Emprende (formerly Optisoft; new domain colchaguaemprende.cl): we help small and medium businesses get organized (know whether they
 make money), get seen and grow. Our product, Mi Negocio, lives at https://mi-negocio.optisoft.cl
 (repo: SirErisstolf/mi-negocio).
 
@@ -11,7 +11,7 @@ index.html          the page (Spanish)
 favicon.svg
 robots.txt  sitemap.xml
 assets/style.css
-assets/logo.svg     eye whose iris is a growing bar chart ("ver tus números")
+assets/logo.svg     round badge: sun rising over Colchagua hills and vineyard rows
 assets/img/         Mi Negocio screenshots (demo data, light theme, 2x)
 ```
 
@@ -28,7 +28,7 @@ python3 -m http.server 8090 --bind 127.0.0.1    # http://127.0.0.1:8090
 `cgi-bin/`. `deploy.sh` only uploads the root files and syncs `assets/`.
 
 ## Content facts (keep in sync with the business)
-- WhatsApp +56 9 7518 9609 · info@optisoft.cl
+- WhatsApp +56 9 7518 9609 · info@colchaguaemprende.cl
 - Mi Negocio: launch price 0,5 UF/month (50% off 1 UF), VAT included, no contract.
 - Other services: quoted on request.
 - Privacy promise: we don't look at a business's data unless they ask us for help.
