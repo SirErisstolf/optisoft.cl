@@ -52,8 +52,8 @@ button) · **info@colchaguaemprende.cl** (cPanel mailbox).
   mode with the **same tokens as Mi Negocio** (primary `#0b6e63` light / `#3fb8a8` dark, income green,
   expense red, warm off-white background). System font.
 - **Logo:** round badge: a golden sun (`#f2b73f`) rising behind teal hills, with vineyard rows in
-  perspective running toward it (Colchagua + growth). Wordmark on two lines: **Colchagua** (bold) over
-  **EMPRENDE** (small, letter-spaced, primary color). `assets/logo.svg` and `favicon.svg` are the same badge.
+  perspective running toward it (Colchagua + growth). Wordmark in one word, two colors: "colchagua**emprende**" ("emprende" bold in primary),
+  next to the badge. `assets/logo.svg` and `favicon.svg` are the same badge.
 - **Sections:** sticky top bar (logo, Servicios, Mi Negocio, Cómo trabajamos, Preguntas,
   "Conversemos") → hero "¿Tu negocio está **ganando** o **perdiendo** plata?" with a balance card
   (vendí $511.690 / gasté $85.000 / gané $426.690) → ¿Es para mi negocio? (chips) → "Ordenarse es
