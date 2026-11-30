@@ -46,6 +46,9 @@ public website, still served at https://optisoft.cl until the new domain is set 
 ## 4. Contact
 WhatsApp **+56 9 7518 9609** (`https://wa.me/56975189609?text=…`, a different prefilled message per
 button) · **info@colchaguaemprende.cl** (cPanel mailbox).
+Social: Instagram https://www.instagram.com/colchaguaemprende.cl/ · Facebook
+https://www.facebook.com/people/Colchagua-Emprende/61597038753082/ (no X/Twitter). Linked as "Síguenos" in
+the green contact band and as icons in the footer.
 
 ## 5. Website (this repo)
 - Plain HTML + CSS, **no JavaScript**, no framework; Spanish (es-CL); mobile-first; light and dark

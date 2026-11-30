@@ -224,3 +224,12 @@ details p { padding: 0 20px 16px; margin: 0; color: var(--muted); }
 /* Footer */
 .footer { padding: 28px 0; border-top: 1px solid var(--border); }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+
+/* Social links */
+.social { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.social a { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); }
+.social a:hover { color: var(--primary); }
+.social svg { flex: none; }
+.social-light { justify-content: center; margin-top: 1.4em; color: rgba(255, 255, 255, 0.85); font-weight: 600; gap: 18px; width: 100%; }
+.social-light a { color: #fff; text-decoration: none; font-weight: 600; }
+.social-light a:hover { color: #fff; text-decoration: underline; }
